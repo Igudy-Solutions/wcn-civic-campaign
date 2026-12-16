@@ -20,7 +20,7 @@ SLIDES = [
         lead="Happy New Year from World Changers Network.",
         punch="2027 is the\nyear *you\nchoose.*",
         size=140,
-        body="Two Saturdays: 16 January and 6 February. Make showing up your first resolution.",
+        body="Saturday 16 January: you choose your President. Make showing up your first resolution.",
         photo="ai-23-inked-group.png",
         pos="50% 12%",
     )),

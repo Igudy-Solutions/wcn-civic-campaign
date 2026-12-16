@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Day 35: Sat 12 Dec 2026. Carousel. Know Your Power.
+"""Day 35: Sat 12 Dec 2026. Carousel, 5 slides. Know the Process.
 
-What does your senator actually do?
-Spine: hook -> 109 senators (3 per state, 1 for the FCT) -> what they do ->
-you elect yours on 16 Jan with the president -> do you know their name?
-Facts: 1999 Constitution (as amended), s.48 and Part II.
+How A President Wins. Presidential election only (Arkcore, 1 Dec 2026).
+The two tests a candidate must pass to be declared President in the first round.
+Anything procedural or legal is marked VERIFY in captions.md.
 """
 import os
 import sys
@@ -16,44 +15,35 @@ from plan import folder_for  # noqa: E402
 DAY = 35
 OUT = folder_for(DAY)
 
-SLIDES = [
-    ("cover", dict(
-        title="What does\nyour senator\n*actually do?*",
-        size=132,
-        photo="ai-14-town-hall.png",
-    )),
-    ("stat", dict(
-        kicker="The Senate",
-        lead="Three for every state, one for the FCT:",
-        number="109",
-        label="senators. *One of them is yours.*",
-        photo="ai-01-polling-queue.png",
-        source="1999 Constitution",
-    )),
-    ("list", dict(
-        kicker="The job",
-        title="What your\n*senator does*",
-        size=96,
-        items=[("Makes federal laws", "Every Act of the National Assembly passes the Senate"),
-               ("Approves the national budget", "No federal spending without it"),
-               ("Confirms top appointments", "Ministers, ambassadors, service chiefs"),
-               ("Checks the government", "Committees question ministries and agencies"),
-               ("Speaks for your district", "Brings your area's needs to Abuja")],
-        photo="ai-10-classroom.png",
-    )),
-    ("statement", dict(
-        lead="You choose your senator on\nSaturday 16 January, the same day as the president.",
-        punch="Can you name\nyours today?",
-        size=124,
-        photo="ai-15-bus-stop-phone.png",
-    )),
-    ("cta", dict(
-        lead="Find out who represents your senatorial\ndistrict, and who wants to.",
-        punch="Know them.\nThen vote.",
-        body="Save this. Share it with someone who skips the Senate box.",
-        photo="ai-23-inked-group.png",
-    )),
-]
+SLIDES = [('cover',
+  {'title': 'The most votes\nis not enough\n*to become\nPresident.*',
+   'size': 116,
+   'photo': 'ai-06-walk-to-vote.png'}),
+ ('list',
+  {'kicker': 'To win in the first round',
+   'title': 'Two tests.\nBoth must *pass.*',
+   'size': 96,
+   'items': [('The highest number of votes', 'Across the whole country'),
+             ('At least 25% of the votes', 'In at least two thirds of the states and the FCT')],
+   'photo': 'ai-31-tree-meeting.png'}),
+ ('stat',
+  {'lead': 'The second test is the one most people\nhave never heard of.',
+   'number': '25%',
+   'size': 250,
+   'label': 'in two thirds of the states\n*and the FCT.*',
+   'body': 'A winner needs support across Nigeria, not just one region.',
+   'photo': 'ai-11-market-trader.png'}),
+ ('statement',
+  {'lead': 'That means the votes in every state\nshape the result.',
+   'punch': 'Your state\ncounts.',
+   'size': 140,
+   'body': 'Wherever you live, your vote helps decide whether a candidate passes the test.',
+   'photo': 'ai-01-polling-queue.png'}),
+ ('cta',
+  {'lead': 'Every state. Every vote. Saturday 16 January.',
+   'punch': 'Your vote\ntravels far.',
+   'body': 'Save this. Share it with someone who thinks only the big cities decide.',
+   'photo': 'ai-12-handshake.png'})]
 
 if __name__ == "__main__":
     render_post(SLIDES, OUT, day=DAY)

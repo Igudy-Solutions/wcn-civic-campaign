@@ -17,7 +17,7 @@ DAY = 24
 OUT = os.path.join(V.ROOT, folder_for(DAY))
 t = V.tag
 
-LINES = ['Planning to travel out of Nigeria soon?', 'Nigeria has no voting from abroad. No postal votes. No embassy voting.', 'You can only vote in person, at your own polling unit.', 'If you can, book your trip after Saturday the sixteenth of January.', "And if you'll still be here on the sixth of February, vote again.", 'Vote before you go.']
+LINES = ['Planning to travel out of Nigeria soon?', 'Nigeria has no voting from abroad. No postal votes. No embassy voting.', 'You can only vote in person, at your own polling unit.', 'If you can, book your trip after Saturday the sixteenth of January.', 'Vote before you go.']
 
 
 def spec():
@@ -35,9 +35,7 @@ def spec():
           {V.mark("tick", 820, 1060, 140, a + V.LEAD + 2.0)}'''),
         V.scene(3, "ai-15-bus-stop-phone.png", 'If you can, book your trip after Saturday the sixteenth of January.', lambda a, b: f'''
           <div class="a cal" data-fx="slideup" data-r="-3" data-in="{a + V.LEAD + 1.4}" data-out="{b}" style="left:120px;top:420px"><div class="m">JANUARY 2027</div><div class="n">16</div><div class="d">SATURDAY</div><div class="o">Book your trip after this</div></div>''', pos="50% 15%"),
-        V.scene(4, "ai-06-walk-to-vote.png", "And if you'll still be here on the sixth of February, vote again.", lambda a, b: f'''
-          <div class="a cal" data-fx="slideup" data-r="3" data-in="{a + V.LEAD + 1.4}" data-out="{b}" style="left:120px;top:420px"><div class="m">FEBRUARY 2027</div><div class="n">6</div><div class="d">SATURDAY</div><div class="o">Governor and State Assembly</div></div>'''),
-        V.end_card(5, "ai-16-pvc-proud.png", 'Vote before you go.', line='Vote before you go.'),
+        V.end_card(4, "ai-16-pvc-proud.png", 'Vote before you go.', line='Vote before you go.'),
     ]
 
 

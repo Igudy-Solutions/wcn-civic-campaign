@@ -34,7 +34,7 @@ SLIDES = [
         kicker="Between elections",
         title="Five ways to\n*hold them to account*",
         size=88,
-        items=[("Know who represents you", "Your Senator, Rep, State Assembly member and LG chair"),
+        items=[("Know what the President is responsible for", "Security, the economy, the federal budget"),
                ("Show up to town halls", "Constituency meetings are open. Ask your question"),
                ("Follow the money", "Budgets are public documents. Ask what was spent where"),
                ("Track the promises", "Roads, schools, clinics in your area. Done or not?"),

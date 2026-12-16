@@ -14,7 +14,7 @@ Accountability is a habit, not one day. Five practical ways to watch the people 
 |---|---|---|
 | 1 | Town hall, young woman asking a question | Who checks the people in charge? You do |
 | 2 | Friends talking on a roadside bench | Voting is the biggest check, not the only one |
-| 3 | Residents photographing a posted results sheet | Five ways: know your reps, town halls, follow the money, track promises, speak up |
+| 3 | Residents photographing a posted results sheet | Five ways: know the President's job, town halls, follow the money, track promises, speak up |
 | 4 | Inked thumb | Your vote is your verdict |
 | 5 | Young voters with inked thumbs | Watch them. Then vote |
 
@@ -24,36 +24,22 @@ Accountability is a habit, not one day. Five practical ways to watch the people 
 
 - No figures on this post
 
-## Instagram caption
+## Caption (Instagram and X, one post)
+
+X now takes more than 4 images in one post, so this is one caption with all the slides attached, no thread.
 
 Who checks the people in charge? You do.
 
 Voting is the biggest check you have. It isn't the only one. Between elections:
 
-1. Know who represents you: Senator, Rep, State Assembly member, LG chair
-2. Show up to town halls and constituency meetings
-3. Follow the money. Budgets are public documents
-4. Track the promises made for your area
+1. Know what the President is responsible for: security, the economy, the federal budget  
+2. Show up to town halls and public meetings  
+3. Follow the money. The federal budget is a public document  
+4. Track the promises the President made  
 5. Speak up, peacefully: letters, petitions, community groups, the media
 
-Then on election day, bring what you saw. Your vote is your verdict.
+Then on 16 January, bring what you saw. Your vote is your verdict.
 
 Pick one thing to do this month.
 
 #YourVoteYourVoice #YourVoteCounts #NigeriaDecides2027 #42DaysToGo
-
-## X (Twitter)
-
-X allows 4 images per post, so this goes out as a thread.
-
-**Post 1** (slides 1 to 4)
-
-Who checks the people in charge? You do.
-
-1 Know who represents you
-2 Show up to town halls
-3 Follow the money. Budgets are public
-4 Track the promises
-5 Speak up, peacefully
-
-Then vote. Your vote is your verdict. #NigeriaDecides2027

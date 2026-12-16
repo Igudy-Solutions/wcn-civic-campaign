@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Day 11: Tue 5 Jan 2027. Carousel. Know Your Power.
+"""Day 11: Tue 05 Jan 2027. Carousel, 5 slides. Know the Process.
 
-Five offices. Two Saturdays. The recap.
-Spine: hook -> the two dates and what is on each ballot -> same PVC, same
-polling unit -> CTA. Facts: INEC timetable.
+How To Mark Your Presidential Ballot. Presidential election only (Arkcore, 1 Dec 2026).
+How to mark the presidential ballot so your vote counts.
+Anything procedural or legal is marked VERIFY in captions.md.
 """
 import os
 import sys
@@ -15,44 +15,38 @@ from plan import folder_for  # noqa: E402
 DAY = 11
 OUT = folder_for(DAY)
 
-SLIDES = [
-    ("cover", dict(
-        title="Five offices.\nTwo Saturdays.\n*The recap.*",
-        size=124,
-        photo="ai-07-ballot-box.png",
-    )),
-    ("dates", dict(
-        kicker="Saturday 16 January",
-        title="Three\n*ballots*",
-        size=96,
-        rows=[("1", "Ballot", "President", "And vice president, on one ticket"),
-              ("2", "Ballot", "Senate", "Your senatorial district"),
-              ("3", "Ballot", "House of Reps", "Your federal constituency")],
-        photo="ai-01-polling-queue.png",
-        source="INEC",
-    )),
-    ("dates", dict(
-        kicker="Saturday 6 February",
-        title="Two\n*ballots*",
-        size=96,
-        rows=[("4", "Ballot", "Governor", "And deputy. In 28 states"),
-              ("5", "Ballot", "State House of Assembly", "Your state constituency. All 36 states")],
-        photo="ai-06-walk-to-vote.png",
-        source="INEC",
-    )),
-    ("statement", dict(
-        lead="Same PVC. Same polling unit. Both days.",
-        punch="Don't stop\nat the first\nSaturday.",
-        size=118,
-        photo="ai-02-inked-thumb.png",
-    )),
-    ("cta", dict(
-        lead="Five offices. Five choices. All yours.",
-        punch="Vote both\nSaturdays.",
-        body="Save this and share it with your family group.",
-        photo="ai-23-inked-group.png",
-    )),
-]
+SLIDES = [('cover',
+  {'title': 'How to mark\nyour presidential\n*ballot right.*',
+   'size': 118,
+   'photo': 'ai-07-ballot-box.png'}),
+ ('list',
+  {'kicker': 'Step by step',
+   'title': 'Mark it\n*right*',
+   'size': 96,
+   'items': [('Ink your thumb', 'Use the ink pad at the booth'),
+             ('One thumbprint, one box', 'Next to the party you choose'),
+             ('Stay inside the box', 'A print across two boxes can void your vote'),
+             ('Fold it as shown', "So the ink doesn't smudge onto another box"),
+             ('Drop it in yourself', 'In the ballot box, in full view')],
+   'photo': 'ai-22-official-explains.png'}),
+ ('stat',
+  {'lead': "Every party on the presidential ballot,\nin INEC's order.",
+   'number': '18',
+   'size': 280,
+   'label': "parties. *Know your\nchoice's logo.*",
+   'photo': 'ai-03-public-count.png'}),
+ ('statement',
+  {'lead': 'Your ballot is secret.',
+   'punch': 'Nobody needs\nto see it.',
+   'size': 124,
+   'body': "Don't show it or photograph it.",
+   'photo': 'ai-01-polling-queue.png'}),
+ ('cta',
+  {'lead': 'Ink. One box. Fold. Drop.',
+   'punch': 'Then do it\non 16 January.',
+   'size': 116,
+   'body': 'Save this and share it with a first-time voter.',
+   'photo': 'ai-02-inked-thumb.png'})]
 
 if __name__ == "__main__":
     render_post(SLIDES, OUT, day=DAY)

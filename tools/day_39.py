@@ -1,12 +1,9 @@
 #!/usr/bin/env python3
-"""Day 39: Tue 8 Dec 2026. Carousel. Know Your Power.
+"""Day 39: Tue 08 Dec 2026. Carousel, 5 slides. Know Your Power.
 
-Your governor touches more of your daily life than your president.
-Spine: hook -> most of what you use every day is run by your state -> what
-the governor controls -> when you choose (6 Feb, 28 states) -> CTA.
-Facts: governorship elections on Sat 6 Feb 2027 in 28 states; 8 states
-(Anambra, Bayelsa, Edo, Ekiti, Imo, Kogi, Ondo, Osun) elect governors on a
-separate calendar (INEC).
+What A President Actually Controls. Presidential election only (Arkcore, 1 Dec 2026).
+What the presidency actually controls, so voters can judge candidates against the real job.
+Anything procedural or legal is marked VERIFY in captions.md.
 """
 import os
 import sys
@@ -18,45 +15,34 @@ from plan import folder_for  # noqa: E402
 DAY = 39
 OUT = folder_for(DAY)
 
-SLIDES = [
-    ("cover", dict(
-        title="Your governor\ntouches more\nof your life than\n*your president.*",
-        size=112,
-        photo="ai-09-hospital.png",
-    )),
-    ("statement", dict(
-        lead="The road outside your house. The clinic\ndown the street. Your child's secondary school.",
-        punch="Most of it is\nrun by your\nstate.",
-        size=124,
-        photo="ai-10-classroom.png",
-    )),
-    ("list", dict(
-        kicker="What your governor runs",
-        title="The state\n*government*",
-        size=96,
-        items=[("State roads", "Building and fixing the roads the state owns"),
-               ("Health", "State hospitals and much of primary health care"),
-               ("Education", "Public secondary schools and state universities"),
-               ("Water and environment", "Water supply, sanitation, waste"),
-               ("The state budget", "How the state's money is raised and spent")],
-        photo="ai-11-market-trader.png",
-    )),
-    ("dates", dict(
-        kicker="When you choose",
-        title="Governor:\n*Saturday 6 Feb*",
-        size=96,
-        rows=[("6 Feb", "2027", "Governorship election", "In 28 states. Same day as State House of Assembly"),
-              ("8 states", "Other dates", "Anambra, Bayelsa, Edo, Ekiti, Imo, Kogi, Ondo, Osun", "Their governors are elected on a separate calendar")],
-        photo="ai-01-polling-queue.png",
-        source="INEC",
-    )),
-    ("cta", dict(
-        lead="16 January matters. So does 6 February.\nDon't stop after the first Saturday.",
-        punch="Vote twice.\nBoth Saturdays.",
-        body="Same PVC, same polling unit. Save this and set a reminder.",
-        photo="ai-23-inked-group.png",
-    )),
-]
+SLIDES = [('cover',
+  {'title': 'What does a\nPresident actually\n*control?*', 'size': 118, 'photo': 'ai-14-town-hall.png'}),
+ ('list',
+  {'kicker': 'The federal government',
+   'title': "The President's\n*job*",
+   'size': 92,
+   'items': [('Security', 'Commander-in-Chief of the armed forces'),
+             ('The federal budget', 'Proposed by the President every year'),
+             ('Foreign affairs and trade', 'Borders, customs, ports, other countries'),
+             ('Federal roads, power and rail', 'Projects on the federal list'),
+             ('Top appointments', 'Ministers and heads of federal agencies')],
+   'photo': 'ai-18-bus-park.png'}),
+ ('statement',
+  {'lead': 'Prices at the market. Safety on the highway.\nLight in your house.',
+   'punch': 'Decisions that\nstart in Abuja.',
+   'size': 118,
+   'body': 'Not everything, but a lot. That is why this vote matters.',
+   'photo': 'ai-11-market-trader.png'}),
+ ('statement',
+  {'lead': 'So before 16 January, ask every candidate\nthe same question.',
+   'punch': 'How will you\nuse these powers?',
+   'size': 112,
+   'photo': 'ai-13-family-table.png'}),
+ ('cta',
+  {'lead': 'One vote on 16 January decides who holds\nthese powers for the next four years.',
+   'punch': 'Choose\ncarefully.',
+   'body': 'Save this. Share it with someone who thinks the presidency is far away.',
+   'photo': 'ai-15-bus-stop-phone.png'})]
 
 if __name__ == "__main__":
     render_post(SLIDES, OUT, day=DAY)

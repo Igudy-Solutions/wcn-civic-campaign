@@ -1,13 +1,9 @@
 #!/usr/bin/env python3
-"""Day 33: Mon 14 Dec 2026. Carousel. Know the Candidates.
+"""Day 33: What INEC Can And Cannot Do. Carousel, 5 slides. Know the Process.
 
-Meet the candidates, part 5 of 6: tickets 14 to 16 (NRM, PDP, PRP).
-Same layout for everyone, INEC facts only (age, running mate, qualifications
-as printed), party colours from tools/parties.py, INEC ballot order.
-
-Photos: real photos only, never AI. Save a cut-out PNG as
-images/candidates/<party>-president.png and re-run; until then a party
-monogram stands in.
+Replaces Meet The Candidates (Arkcore, 30 Nov 2026: candidate profiles dropped).
+Words from the caption Arkcore approved. Anything procedural is marked VERIFY
+in captions.md and checked against INEC's latest guidance before posting.
 """
 import os
 import sys
@@ -15,35 +11,38 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_carousel import render_post  # noqa: E402
 from plan import folder_for  # noqa: E402
-from preview_candidate import candidate_slide  # noqa: E402
 
 DAY = 33
 OUT = folder_for(DAY)
 
-TICKETS = ['NRM', 'PDP', 'PRP']
-
-SLIDES = [
-    ("cover", dict(
-        title="Meet the\ncandidates.\n*Part 5 of 6.*",
-        size=132,
-        photo="ai-23-inked-group.png",
-    )),
-    ("statement", dict(
-        lead="All 18 presidential candidates,\nin INEC's ballot order. Tickets 14 to 16.",
-        punch="Same layout.\nSame facts.\nNo favourites.",
-        size=104,
-        body="Age, running mate and qualifications as INEC lists them. We don't rank, endorse or comment.",
-        photo="ai-07-ballot-box.png",
-        source="INEC final list",
-    )),
-] + [candidate_slide(t) for t in TICKETS] + [
-    ("cta", dict(
-        lead="Next in the series: tickets 17 to 19.",
-        punch="Know every\nname.",
-        body="Information, not endorsement. Your vote, your choice.",
-        photo="ai-01-polling-queue.png",
-    )),
-]
+SLIDES = [('cover', {'title': 'What can INEC\ndo in the\n*presidential\nelection?*', 'size': 140, 'photo': 'ai-05-bvas-accreditation.png'}),
+ ('list',
+  {'title': 'INEC *can:*',
+   'size': 104,
+   'items': ['Conduct the election',
+             'Accredit voters',
+             'Count votes in public',
+             'Upload results to IReV',
+             'Declare the President'],
+   'photo': 'ai-08-pvc-collection.png'}),
+ ('list',
+  {'title': 'INEC *cannot:*',
+   'size': 104,
+   'items': ['Pick your candidate',
+             'Guarantee outcomes',
+             ('Stop you from voting', 'If you are in the queue')],
+   'photo': 'ai-27-wheelchair-voter.png'}),
+ ('list',
+  {'title': 'What you can do\nthat INEC *cannot.*',
+   'size': 92,
+   'items': ['Show up', 'Bring your PVC', 'Watch the count', 'Know the result at your unit before you leave'],
+   'photo': 'ai-16-pvc-proud.png'}),
+ ('cta',
+  {'lead': 'INEC runs the process.',
+   'punch': 'You run the\nparticipation.',
+   'size': 120,
+   'body': 'Save this, and send it to someone who thinks it is all out of our hands.',
+   'photo': 'ai-40-after-the-count.png'})]
 
 if __name__ == "__main__":
     render_post(SLIDES, OUT, day=DAY)

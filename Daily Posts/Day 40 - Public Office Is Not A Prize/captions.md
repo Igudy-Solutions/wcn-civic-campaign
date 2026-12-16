@@ -20,24 +20,16 @@ Reframes the election as hiring: public office is a job paid for by the public.
 
 - No figures on this post
 
-## Instagram caption
+## Caption (Instagram and X, one post)
+
+X now takes more than 4 images in one post, so this is one caption with all the slides attached, no thread.
 
 Public office is not a prize. It's a job.
 
 Public money pays every elected official. That makes the public the boss.
 
-On 16 January and 6 February you're not crowning a winner. You're hiring someone to serve you for four years. Read the CV. Check the record. Ask how they'll do the work.
+On 16 January you're not crowning a winner. You're hiring a President to serve you for four years. Read the CV. Check the record. Ask how they'll do the work.
 
 Hire carefully.
 
 #YourVoteYourVoice #YourVoteCounts #NigeriaDecides2027 #40DaysToGo
-
-## X (Twitter)
-
-**Post 1**
-
-Public office is not a prize. It's a job.
-
-Public money pays them. The public is the boss.
-
-On 16 Jan and 6 Feb you're hiring someone for four years. Read the CV. Check the record. Hire carefully. #NigeriaDecides2027

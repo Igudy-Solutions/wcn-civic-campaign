@@ -12,32 +12,24 @@ New Year's Day post: the year you choose.
 
 | # | Photo | What it carries |
 |---|---|---|
-| 1 | Young voters with inked thumbs | Happy New Year. 2027 is the year you choose. 16 Jan and 6 Feb |
+| 1 | Young voters with inked thumbs | Happy New Year. 2027 is the year you choose. 16 January, your President |
 
 ## Sources
 
 (not printed on the slides)
 
-- Election dates Sat 16 Jan and Sat 6 Feb 2027: INEC revised timetable, 26 Feb 2026
+- Presidential election Sat 16 Jan 2027: INEC revised timetable, 26 Feb 2026
 
-## Instagram caption
+## Caption (Instagram and X, one post)
+
+X now takes more than 4 images in one post, so this is one caption with all the slides attached, no thread.
 
 Happy New Year from all of us at World Changers Network.
 
 2027 is the year you choose.
 
-Two Saturdays: 16 January for President and the National Assembly, 6 February for Governor and State Assembly.
+Saturday 16 January: you choose your President for the next four years.
 
 Make showing up your first resolution of the year.
 
 #YourVoteYourVoice #YourVoteCounts #NigeriaDecides2027 #15DaysToGo
-
-## X (Twitter)
-
-**Post 1**
-
-Happy New Year from World Changers Network.
-
-2027 is the year you choose. Sat 16 Jan and Sat 6 Feb.
-
-Make showing up your first resolution. #NigeriaDecides2027

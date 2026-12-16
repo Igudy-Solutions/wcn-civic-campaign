@@ -46,3 +46,21 @@ Added 20 Nov 2026 for Days 56 to 47 (same rules, same Figma file):
 | ai-27-wheelchair-voter.png | Voter in a wheelchair given priority and helped by an official |
 
 - ai-16-pvc-proud-card.png: ai-16-pvc-proud with a generic voter-card face added by tools/pvc_card.py.
+
+Added 1 Dec 2026 for Days 45 to 30 (same rules, Figma file "WCN Civic Campaign - AI backgrounds (Days 45 to 30)"):
+
+| File | Scene |
+|---|---|
+| ai-28-bus-stop-reading.png | Young woman at a Lagos bus stop reading a plain booklet |
+| ai-29-buka-compare.png | Two friends at a buka table comparing booklets |
+| ai-30-lecture-debate.png | University students debating in a lecture hall |
+| ai-31-tree-meeting.png | Community meeting under a shade tree, a young man asking a question |
+| ai-32-kitchen-notes.png | Young woman making notes at the kitchen table, her mother beside her |
+| ai-33-observers-clipboards.png | Two observers in plain vests with clipboards at a polling unit |
+| ai-34-watching-count.png | Young woman, arms folded, watching the count |
+| ai-35-waiting-for-count.png | Friends on a low wall at dusk waiting for the count |
+| ai-36-notes-on-phone.png | Young man noting the time on his phone at a polling unit |
+| ai-37-agents-watch-count.png | Agents on benches watching officials count |
+| ai-38-calm-phone-call.png | Woman stepping away from the queue to make a calm phone call |
+| ai-39-writing-notes.png | Close-up, writing notes in a notebook, wristwatch visible |
+| ai-40-after-the-count.png | Friends at sunset after the count, looking at a phone |

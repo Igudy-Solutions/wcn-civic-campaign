@@ -47,15 +47,9 @@ SLIDES = [
         size=124,
         photo="ai-01-polling-queue.png",
     )),
-    ("statement", dict(
-        lead="And smaller races are closer still.",
-        punch="Senate, Reps and\nState Assembly seats\nare often won by\n*a few thousand votes.*",
-        size=88,
-        photo="ai-26-results-wall.png",
-    )),
     ("cta", dict(
         lead="Your vote counts when it's counted.\nIt's only counted if you show up.",
-        punch="Show up.\n16 Jan. 6 Feb.",
+        punch="Show up.\n16 January.",
         body="Send this to the friend who always says it doesn't matter.",
         photo="ai-23-inked-group.png",
     )),

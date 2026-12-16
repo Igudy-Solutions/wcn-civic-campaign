@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Day 26: Mon 21 Dec 2026. Carousel. Know Your Power.
+"""Day 26: Mon 21 Dec 2026. Carousel, 5 slides. Know the Candidates.
 
-The election nobody talks about: your State House of Assembly.
-Spine: hook -> every state elects one, on 6 Feb -> 24 to 40 members per
-state -> what they do (incl. checking the governor) -> can you name yours.
-Facts: 1999 Constitution (as amended), ss.90-93, 188; INEC timetable.
+Watch The Presidential Debate Like A Hiring Panel. Presidential election only (Arkcore, 1 Dec 2026).
+Four questions to score any candidate's debate answers, the same for everyone.
+Anything procedural or legal is marked VERIFY in captions.md.
 """
 import os
 import sys
@@ -16,45 +15,35 @@ from plan import folder_for  # noqa: E402
 DAY = 26
 OUT = folder_for(DAY)
 
-SLIDES = [
-    ("cover", dict(
-        title="The election\nnobody talks\nabout: *your State\nHouse of Assembly.*",
-        size=108,
-        photo="ai-14-town-hall.png",
-    )),
-    ("statement", dict(
-        lead="Saturday 6 February, the same day as governor.\nIn all 36 states.",
-        punch="Your state's\nlawmakers.",
-        size=124,
-        body="Each state has between 24 and 40 members, one for each state constituency.",
-        photo="ai-01-polling-queue.png",
-        source="1999 Constitution",
-    )),
-    ("list", dict(
-        kicker="What they do",
-        title="The job\n*nobody explains*",
-        size=96,
-        items=[("Make your state's laws", "From land and markets to local rules"),
-               ("Approve the state budget", "The governor can't spend without it"),
-               ("Check the governor", "Committees question ministries and contracts"),
-               ("Can remove a governor", "Impeachment starts in the Assembly"),
-               ("Represent your area", "Your member is a short drive away")],
-        photo="ai-11-market-trader.png",
-    )),
-    ("statement", dict(
-        lead="Most people vote for governor\nand skip the Assembly box.",
-        punch="Don't skip it.",
-        size=132,
-        body="A governor with no one checking them is a governor with no limits.",
-        photo="ai-07-ballot-box.png",
-    )),
-    ("cta", dict(
-        lead="Find out who represents your state\nconstituency, and who wants to.",
-        punch="6 Feb.\nTwo ballots.",
-        body="Governor and State Assembly. Same PVC, same polling unit.",
-        photo="ai-23-inked-group.png",
-    )),
-]
+SLIDES = [('cover',
+  {'title': 'Watch the\npresidential debate\n*like a hiring\npanel.*',
+   'size': 112,
+   'photo': 'ai-30-lecture-debate.png'}),
+ ('list',
+  {'kicker': 'Score every answer',
+   'title': 'Four\n*questions*',
+   'size': 96,
+   'items': [('Did they answer the question?', 'Or change the subject?'),
+             ('Is there a how?', 'Steps, money, timeline'),
+             ('Does it match the manifesto?', 'And what they said before?'),
+             ('Could you check it later?', 'A promise you can measure')],
+   'photo': 'ai-29-buka-compare.png'}),
+ ('statement',
+  {'lead': 'Watch out for the line that gets the cheer.',
+   'punch': 'A good line\nis not a plan.',
+   'size': 124,
+   'photo': 'ai-13-family-table.png'}),
+ ('statement',
+  {'lead': 'After the debate, talk it through.',
+   'punch': 'Compare notes,\nnot insults.',
+   'size': 124,
+   'body': 'Disagree with your friends. Stay friends.',
+   'photo': 'ai-04-friends-debate.png'}),
+ ('cta',
+  {'lead': 'Missed it? Watch the full recording\nfrom a trusted broadcaster.',
+   'punch': 'Watch. Score.\nChoose.',
+   'body': 'Non-partisan. Your vote, your choice. Just use it.',
+   'photo': 'ai-34-watching-count.png'})]
 
 if __name__ == "__main__":
     render_post(SLIDES, OUT, day=DAY)
